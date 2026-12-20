@@ -47,7 +47,3 @@ Measured against AI readers applying the same scoring rubric, on 240 unseen and 
 - Where the tool reports High confidence, direction matched on 98%
 
 Known weak spots are sarcasm with no recognisable pattern, mixed reviews where importance depends on context, and long stories that criticise without negative words. Rows marked Medium or Low confidence are worth reading by hand. The lexicon is English only.
-
-## Status
-
-Version 1.0. Scores are a reading of wording by fixed rules and should support, not replace, judgement.
